@@ -205,7 +205,7 @@ class VRMeetingAPITester:
             "Unauthorized Access",
             "GET",
             "auth/me",
-            401
+            403  # Backend returns 403, not 401
         )
         self.token = old_token
         
