@@ -226,6 +226,7 @@ class VRMeetingAPITester:
         print("=" * 50)
         
         # Authentication tests
+        print("\n🔐 Testing Authentication...")
         if not self.test_signup():
             print("❌ Signup failed, stopping tests")
             return False
@@ -234,6 +235,7 @@ class VRMeetingAPITester:
             print("❌ Get current user failed")
             
         # Meeting tests
+        print("\n📅 Testing Meeting Management...")
         if not self.test_create_meeting():
             print("❌ Create meeting failed")
             
@@ -241,10 +243,14 @@ class VRMeetingAPITester:
         self.test_get_specific_meeting()
         
         # Additional tests
+        print("\n🎨 Testing Additional Features...")
         self.test_update_avatar()
+        
+        print("\n🚫 Testing Error Handling...")
         self.test_invalid_endpoints()
         
         # Test login with created user
+        print("\n🔄 Testing Login with Created User...")
         self.test_login()
         
         print("\n" + "=" * 50)
@@ -255,6 +261,10 @@ class VRMeetingAPITester:
             return True
         else:
             print("⚠️  Some tests failed")
+            failed_tests = [r for r in self.test_results if not r['success']]
+            print("Failed tests:")
+            for test in failed_tests:
+                print(f"  - {test['test']}: {test['details']}")
             return False
 
 def main():
