@@ -1,9 +1,42 @@
 {
-  "summary": {
-    "total_tests": 0,
-    "passed_tests": 0,
-    "success_rate": "0%",
-    "timestamp": "2026-02-12T08:29:54.938409"
-  },
-  "detailed_results": []
+  "total_tests": 7,
+  "passed_tests": 7,
+  "failed_tests": [],
+  "test_details": [
+    {
+      "test": "signup",
+      "status": "pass",
+      "details": "User created successfully"
+    },
+    {
+      "test": "get_user",
+      "status": "pass",
+      "details": "User data retrieved"
+    },
+    {
+      "test": "create_meeting",
+      "status": "pass",
+      "details": "Meeting created with ID: 419aee66-ecec-4c3c-aa07-c248a7d441fb"
+    },
+    {
+      "test": "get_meetings",
+      "status": "pass",
+      "details": "Retrieved 4 meetings"
+    },
+    {
+      "test": "get_specific_meeting",
+      "status": "pass",
+      "details": "Meeting retrieved successfully"
+    },
+    {
+      "test": "login",
+      "status": "pass",
+      "details": "Login successful"
+    },
+    {
+      "test": "error_handling",
+      "status": "pass",
+      "details": "Invalid login properly rejected"
+    }
+  ]
 }
