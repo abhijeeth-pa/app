@@ -1,0 +1,138 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Orbital Meet",
+      "vibe": "Immersive, Spatial, Futuristic, Collaborative",
+      "archetype": "The Digital Campus",
+      "theme_mode": "dark"
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Orbitron, sans-serif",
+        "body": "Exo 2, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "imports": [
+        "https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+      ],
+      "scale": {
+        "h1": "text-6xl md:text-8xl font-black tracking-tighter uppercase",
+        "h2": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-semibold tracking-wide",
+        "body": "text-base md:text-lg leading-relaxed font-light",
+        "caption": "text-xs font-mono tracking-widest uppercase opacity-70"
+      }
+    },
+    "colors": {
+      "palette": {
+        "background": "#030712",
+        "foreground": "#F8FAFC",
+        "primary": "#06B6D4",
+        "primary_foreground": "#000000",
+        "secondary": "#7C3AED",
+        "accent": "#D946EF",
+        "muted": "#1E293B",
+        "border": "rgba(255, 255, 255, 0.1)"
+      },
+      "gradients": {
+        "hero": "bg-gradient-to-b from-cyan-500/20 via-purple-500/10 to-transparent",
+        "glass": "bg-slate-950/40 backdrop-blur-xl border border-white/10 shadow-2xl",
+        "glow": "shadow-[0_0_30px_-5px_rgba(6,182,212,0.6)]"
+      },
+      "functional": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444",
+        "info": "#3B82F6"
+      }
+    },
+    "layout": {
+      "spacing": {
+        "container_padding": "p-6 md:p-12 lg:p-24",
+        "section_gap": "gap-16 md:gap-32",
+        "element_gap": "gap-4 md:gap-8"
+      },
+      "grids": {
+        "bento": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+        "hero": "grid grid-cols-1 lg:grid-cols-12 gap-12 items-center"
+      },
+      "radius": {
+        "default": "rounded-2xl",
+        "button": "rounded-full",
+        "panel": "rounded-3xl"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_-5px_rgba(6,182,212,0.5)] transition-all duration-300 hover:scale-105 active:scale-95 font-bold uppercase tracking-wider px-8 py-4 rounded-full",
+        "secondary": "bg-transparent border border-white/20 hover:bg-white/10 text-white backdrop-blur-md transition-all duration-300 px-8 py-4 rounded-full uppercase tracking-wider font-medium",
+        "ghost": "hover:bg-white/5 text-white/70 hover:text-white transition-colors px-4 py-2 rounded-lg"
+      },
+      "cards": {
+        "glass": "bg-slate-950/30 backdrop-blur-2xl border border-white/10 rounded-3xl p-8 hover:border-primary/50 transition-colors duration-500 group relative overflow-hidden",
+        "solid": "bg-slate-900 border border-slate-800 rounded-2xl p-6"
+      },
+      "inputs": {
+        "default": "bg-slate-950/50 border-white/10 focus:border-primary/50 focus:ring-1 focus:ring-primary/50 rounded-xl px-4 py-3 text-white placeholder:text-white/30 transition-all"
+      }
+    },
+    "visual_enhancers": {
+      "effects": [
+        "Use 'backdrop-blur-xl' for all floating panels (HUD style).",
+        "Add 'noise' texture overlay to the background for filmic grain.",
+        "Use 'mix-blend-mode: overlay' for glowing accents.",
+        "Animate borders using 'mask-image' for active states."
+      ],
+      "animations": {
+        "hover": "transition-all duration-300 ease-out hover:-translate-y-1",
+        "entrance": "animate-in fade-in slide-in-from-bottom-8 duration-700",
+        "float": "animate-bounce duration-[3000ms]"
+      }
+    },
+    "assets": {
+      "images": [
+        {
+          "category": "hero_bg",
+          "url": "https://images.unsplash.com/photo-1459550532302-ba13832edcdf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHw0fHx2aXJ0dWFsJTIwcmVhbGl0eSUyMGhlYWRzZXQlMjB1c2VyJTIwZnV0dXJpc3RpY3xlbnwwfHx8fDE3NzA4ODQzNzV8MA&ixlib=rb-4.1.0&q=85",
+          "description": "Man wearing VR headset, dark moody lighting, perfect for hero background"
+        },
+        {
+          "category": "feature_immersion",
+          "url": "https://images.unsplash.com/photo-1758273239313-6c703d089dd4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHx2aXJ0dWFsJTIwcmVhbGl0eSUyMGhlYWRzZXQlMjB1c2VyJTIwZnV0dXJpc3RpY3xlbnwwfHx8fDE3NzA4ODQzNzV8MA&ixlib=rb-4.1.0&q=85",
+          "description": "Woman using VR headset near window, shows accessibility"
+        },
+        {
+          "category": "feature_gaming",
+          "url": "https://images.unsplash.com/photo-1758523670324-647029609b16?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwyfHx2aXJ0dWFsJTIwcmVhbGl0eSUyMGhlYWRzZXQlMjB1c2VyJTIwZnV0dXJpc3RpY3xlbnwwfHx8fDE3NzA4ODQzNzV8MA&ixlib=rb-4.1.0&q=85",
+          "description": "Man in loft apartment using VR, shows lifestyle integration"
+        }
+      ],
+      "icons": "Use 'lucide-react' for UI icons. Use 'phosphor-icons' for specialized VR controls if needed."
+    },
+    "tech_stack_specifics": {
+      "3d_library": "react-three-fiber",
+      "3d_helpers": "@react-three/drei",
+      "physics": "@react-three/rapier",
+      "state_management": "zustand (for VR state)",
+      "styling": "Tailwind CSS + clsx + tailwind-merge",
+      "ui_library": "shadcn/ui (customized for dark mode)"
+    },
+    "instructions_to_main_agent": [
+      "1. SETUP: Install 'lucide-react', 'framer-motion', 'clsx', 'tailwind-merge' immediately.",
+      "2. FONTS: Add the Google Fonts import to 'index.css' or 'App.css' immediately.",
+      "3. THEME: Force DARK MODE by default. Add 'dark' class to html/body or set background to #030712.",
+      "4. LANDING PAGE: Build a 'Hero' section that uses the VR headset image as a background with a heavy gradient overlay (to black). Text should be 'Orbitron' and glowing.",
+      "5. DASHBOARD: Do NOT use a white background. Use the 'Glass' card style defined in components. It should look like a spaceship HUD.",
+      "6. VR ROOM: This is the core. Use 'react-three-fiber'. Create a simple 3D scene (grid floor, floating panels). The UI must be 'World Space' (floating in 3D) or 'Screen Space' (HUD).",
+      "7. AVATARS: For the MVP, use simple geometric shapes (Capsules/Cubes) with different colors to represent users if full 3D models are too complex. Or use 'Ready Player Me' if feasible.",
+      "8. AUDIO: Implement 'Spatial Audio' using Web Audio API PannerNodes. The volume must drop off with distance.",
+      "9. TESTING: Add 'data-testid' to the 'Join Room' button, 'Mute' button, and 'VR Mode' toggle."
+    ],
+    "universal_guidelines": [
+      "Avoid 'AI Slop': No generic gradients, no centered text blocks without purpose.",
+      "Depth is Key: Use z-index and shadows to create layers. The UI should feel like it's floating above the background.",
+      "Micro-interactions: Buttons should glow or scale on hover. Inputs should have a focus ring that glows.",
+      "Accessibility: Ensure text contrast is high (Starlight on Void). Use ARIA labels for VR controls."
+    ]
+  }
+}
